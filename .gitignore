@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+# projects and exports you create while trying things out
+*.local.json
+bevels.csv
+bevels.txt

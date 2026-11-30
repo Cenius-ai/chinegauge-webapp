@@ -1,0 +1,4 @@
+# ChineGauge runs on the Python standard library alone: the tool itself imports
+# nothing from here. This file exists so the test runner is pinned for CI and
+# for `bash install.sh` (Python 3.9+).
+pytest==8.3.3

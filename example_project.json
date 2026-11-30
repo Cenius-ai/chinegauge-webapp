@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "run_counter": 6,
+  "hull": {
+    "name": "Osprey 4.2",
+    "beam_mm": 4500.0,
+    "chine_angle_deg": 32.0,
+    "plank_count": 7,
+    "overrides": {
+      "3": 41.5,
+      "6": 9.0
+    }
+  },
+  "offcuts": [
+    {
+      "length_mm": 2350.0,
+      "width_mm": 180.0,
+      "added_run": 2
+    },
+    {
+      "length_mm": 1200.0,
+      "width_mm": 145.0,
+      "added_run": 3
+    },
+    {
+      "length_mm": 900.0,
+      "width_mm": 120.0,
+      "added_run": 4
+    },
+    {
+      "length_mm": 640.0,
+      "width_mm": 95.0,
+      "added_run": 6
+    }
+  ]
+}
